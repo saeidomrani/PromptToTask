@@ -1,33 +1,46 @@
-# Hi, I'm Saeid Omrani 👋
+# PromptToTask
 
-Senior Software Engineer building practical AI tools
-and developer productivity applications.
+**PromptToTask** is a cross-platform desktop application (Windows, macOS, Linux — built with Python & PySide6) that reduces AI token consumption by decomposing broad prompts into minimal, sequential, fluff-free **Markdown** tasks and routing each task to the best-suited model from your own custom model list.
 
-- 15+ years of software development experience
-- Python, SAP ABAP, JavaScript, and SQL
-- Interested in LLMs, AI automation, and local AI
+## Features
 
-## Featured Project
+- **Cross-Platform Native Desktop UI**: Runs on **Windows**, **macOS**, and **Linux** with native fonts, shortcuts (`Ctrl+Enter` / `⌘+Enter`), and smooth animated thinking indicators.
+- **Multi-Provider Planner Engine**: Supports **OpenAI & OpenAI-compatible APIs** (OpenRouter, Groq, Ollama, LM Studio, DeepSeek, etc.), **Google Gemini** (`generativelanguage.googleapis.com`), and **Anthropic Claude** (`api.anthropic.com`).
+- **Live Model Discovery & Search**: Fetch available models from your API endpoint and filter/select your planner model instantly.
+- **Automatic Capability Tiering**: Add any target AI models you use (independent of your API provider) — tiers (`Fast & Efficient`, `Balanced`, `Frontier / Reasoning`, `Coding Specialist`, `Local / Free`) and capability profiles are assigned automatically, with optional 1-click **Auto-Classify with AI**.
+- **Fluff-Free Markdown Task Boxes**: Each generated task prompt is formatted in strict, copy-ready Markdown inside a chat-style code box with **1-click Copy** and **Raw / Preview** toggle.
+- **Smart Single-Task Detection**: Simple requests stay as 1 cohesive task instead of being artificially split.
+- **Local History & Markdown Export**: Reload previous plans or export full execution plans as `.md` files.
 
-### 🤖 PromptToTask
+## Quick Start
 
-A cross-platform desktop application that decomposes
-complex prompts into structured Markdown tasks and
-supports multiple AI providers.
+### Prerequisites
+- Python 3.9+
 
-- Multi-provider AI integration
-- Automatic model capability classification
-- Prompt decomposition
-- Local history and Markdown export
-- Native desktop interface with PySide6
+### Install Dependencies
+```bash
+pip install -r requirements.txt
+```
 
-## Tech Stack
+### Run
 
-Python · PySide6 · JavaScript · SAP ABAP · SQL · Git
+- **Windows**: Double-click `run.bat` or run:
+  ```bash
+  python main.py
+  ```
+- **macOS / Linux**:
+  ```bash
+  chmod +x run.sh
+  ./run.sh
+  ```
+  Or run `python3 main.py` directly.
 
-## Current Interests
+### Optional Package Install
+```bash
+pip install .
+prompttotask
+```
 
-- AI developer tools
-- LLM orchestration
-- Prompt optimization
-- Local AI applications
+## Privacy Note
+
+Your API key, custom models, and history are stored locally in `config.json` (excluded from Git via `.gitignore`).
