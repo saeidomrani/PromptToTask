@@ -15,3 +15,6 @@ dependencies = [
 
 [project.gui-scripts]
 prompttotask = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "main_window", "api_client", "config_store", "ui_styles", "ui_widgets"]
