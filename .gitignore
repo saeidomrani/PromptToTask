@@ -1,0 +1,30 @@
+# Local config (contains user API keys & history)
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller builds
+build/
+dist/
+*.spec
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials and runtime data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+*.sqlite*
