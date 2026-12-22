@@ -12,6 +12,22 @@
 - **Smart Single-Task Detection**: Simple requests stay as 1 cohesive task instead of being artificially split.
 - **Local History & Markdown Export**: Reload previous plans or export full execution plans as `.md` files.
 
+## Screenshots
+
+The interface is shown with sample data. The task plan is illustrative and was rendered without calling an AI provider.
+
+### Task planning
+
+![Task planning with a sample Markdown task](docs/screenshots/02-task-plan.png)
+
+### Target models
+
+![Target model list and capability tiers](docs/screenshots/03-models.png)
+
+### API settings
+
+![API provider configuration with an empty key field](docs/screenshots/04-api-settings.png)
+
 ## Quick Start
 
 ### Prerequisites
